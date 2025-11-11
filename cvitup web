@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CViTUp — By Recruiters for Jobseekers</title>
+  <meta name="description" content="CViTUp by Gap Recruitment — recruiter-led CVs, interview prep, and global pathway packages." />
+  <style>
+    :root{
+      --brand:#0b4da2; /* deep blue */
+      --accent:#0ea5a0;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f5f7fb;
+      --container:1100px;
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.45}
+    .container{max-width:var(--container);margin:0 auto;padding:0 20px}
+
+    /* NAV */
+    header{background:#fff;box-shadow:0 2px 6px rgba(10,20,40,0.04);position:sticky;top:0;z-index:40}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .logo{font-weight:700;color:var(--brand);letter-spacing:0.6px}
+    nav ul{list-style:none;display:flex;gap:20px;margin:0;padding:0;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px}
+    .cta-btn{background:var(--brand);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+
+    /* HERO */
+    .hero{padding:64px 0;display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center}
+    .hero h1{font-size:34px;margin:0 0 12px}
+    .hero p{margin:0 0 18px;color:var(--muted);max-width:56ch}
+    .hero .hero-ctas{display:flex;gap:12px}
+    .card-visual{background:linear-gradient(180deg,#fff,#f7fbff);padding:22px;border-radius:12px;box-shadow:0 10px 30px rgba(10,20,40,0.06)}
+    .small-feats{display:flex;gap:12px;margin-top:12px}
+    .feat{background:#fff;padding:10px;border-radius:8px;flex:1;text-align:center;font-size:13px}
+
+    /* PACKAGES */
+    .section{padding:48px 0}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .pkg{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(10,20,40,0.04)}
+    .pkg h3{margin:0 0 8px}
+    .price{font-weight:800;color:var(--brand);margin-top:8px}
+    .highlight{border:2px solid rgba(11,77,162,0.08);box-shadow:0 8px 20px rgba(11,77,162,0.06)}
+    .pkg ul{padding-left:18px;margin:10px 0 16px;color:var(--muted)}
+
+    /* ICON GRID */
+    .icon-grid{display:flex;gap:14px;flex-wrap:wrap}
+    .icon-tile{background:#fff;padding:12px 14px;border-radius:10px;display:flex;align-items:center;gap:12px;min-width:230px}
+    .icon{width:38px;height:38px;border-radius:8px;background:linear-gradient(180deg,#eef6ff,#fff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--brand)}
+
+    /* CTA BAND */
+    .cta-band{background:var(--brand);color:#fff;padding:30px;border-radius:12px;margin:24px 0}
+    .cta-band .actions{display:flex;gap:12px;flex-wrap:wrap}
+
+    /* REGISTER EXPAND */
+    .expand-card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 16px rgba(10,20,40,0.04)}
+    .expand-head{display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+    .form{margin-top:12px;display:none}
+    .form input,.form button{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef8;margin-bottom:8px}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* resources */
+    .resource-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+
+    /* testimonials */
+    .testi{background:#fff;padding:16px;border-radius:10px;box-shadow:0 6px 20px rgba(10,20,40,0.04)}
+
+    footer{background:#042a5b;color:#e6eef8;padding:28px 0;margin-top:28px}
+    footer a{color:inherit;text-decoration:none}
+
+    @media(max-width:880px){.hero{grid-template-columns:1fr;}.nav ul{display:none}.hero h1{font-size:26px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">CViTUp<span style="color:var(--muted);font-weight:500"> — By Gap Recruitment</span></div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#consult">Free Consultation</a></li>
+          <li><a href="#interview">Interview Prep</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="cta-btn" href="tel:+254784155512">Enquire Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div>
+        <h1>CViTUp — By Recruiters for Jobseekers</h1>
+        <p>We don’t just write CVs. We position you for opportunities — locally and globally. CViTUp is a career development service by Gap Recruitment, designed for professionals who feel stagnated and are ready to grow, switch careers, or go global.</p>
+        <div class="hero-ctas">
+          <a class="cta-btn" href="tel:+254784155512">Call Now</a>
+          <a class="cta-btn" href="#register" style="background:var(--accent);">Submit Your CV for Review</a>
+        </div>
+        <div class="small-feats">
+          <div class="feat">Resume review in progress</div>
+          <div class="feat">Interview preparation support</div>
+          <div class="feat">CV strategy sessions</div>
+        </div>
+      </div>
+      <aside class="card-visual">
+        <h4 style="margin:0 0 8px">Our Packages</h4>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="display:flex;justify-content:space-between;align-items:center"><strong>Interview Power Prep</strong><span class="small">KES 2,100</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center"><strong>Career Elevate</strong><span class="small">KES 10,500</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center"><strong>Switch</strong><span class="small">KES 12,500</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center"><strong>Global Pathway</strong><span class="small">KES 15,500</span></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="packages">
+      <h2>Our Packages</h2>
+      <p class="small">Choose the package that aligns with your next move — leadership, career switch, or going global.</p>
+      <div class="cards" style="margin-top:18px">
+        <div class="pkg highlight">
+          <h3>Interview Prep Express</h3>
+          <p class="small">Quick-response service for upcoming interviews — rehearsals, targeted coaching, and confidence building within hours.</p>
+          <ul>
+            <li>45-minute mock interview</li>
+            <li>Direct feedback & confidence coaching</li>
+            <li>Tough question support & salary talk guidance</li>
+          </ul>
+          <div class="price">KES 2,100</div>
+          <div style="margin-top:10px"><a class="cta-btn" href="#interview">Book My Power Prep</a></div>
+        </div>
+
+        <div class="pkg">
+          <h3>Career Elevate Package</h3>
+          <p class="small">For professionals with 4–7 years preparing for leadership-track roles.</p>
+          <ul>
+            <li>Master CV + 1 Tailored CV</li>
+            <li>Editable cover letter & LinkedIn upgrade</li>
+            <li>45-minute interview prep</li>
+          </ul>
+          <div class="price">KES 10,500</div>
+          <div style="margin-top:10px"><a class="cta-btn" href="#contact">Start Elevate Package</a></div>
+        </div>
+
+        <div class="pkg">
+          <h3>Career Switch Package</h3>
+          <p class="small">Professionals pivoting into a new field.</p>
+          <ul>
+            <li>Pivot CV + pivot cover letter</li>
+            <li>LinkedIn repositioning</li>
+            <li>30-minute pivot interview prep</li>
+          </ul>
+          <div class="price">KES 12,500</div>
+          <div style="margin-top:10px"><a class="cta-btn" href="#contact">Start Switch Package</a></div>
+        </div>
+
+        <div class="pkg">
+          <h3>Global Pathway Package</h3>
+          <p class="small">Targeting roles in Canada, UK, US, UAE and other global markets.</p>
+          <ul>
+            <li>International CV + country-specific cover letters</li>
+            <li>LinkedIn optimization for global markets</li>
+            <li>Cultural readiness guide & visa-friendly template</li>
+          </ul>
+          <div class="price">KES 15,500</div>
+          <div style="margin-top:10px"><a class="cta-btn" href="#contact">Start Global Pathway</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Why CViTUp</h2>
+      <div class="icon-grid" style="margin-top:12px">
+        <div class="icon-tile"><div class="icon">BR</div><div><strong>Recruiter-Led Expertise</strong><div class="small">Built by recruiters—not just writers.</div></div></div>
+        <div class="icon-tile"><div class="icon">TL</div><div><strong>Tailored Deliverables</strong><div class="small">Master CV + tailored copies & tools.</div></div></div>
+        <div class="icon-tile"><div class="icon">DB</div><div><strong>Candidate Database</strong><div class="small">Get registered in our live job database.</div></div></div>
+        <div class="icon-tile"><div class="icon">GL</div><div><strong>Global Insight</strong><div class="small">Positioning for international markets.</div></div></div>
+        <div class="icon-tile"><div class="icon">5★</div><div><strong>Trusted Results</strong><div class="small">5-star service, proven placements.</div></div></div>
+        <div class="icon-tile"><div class="icon">VT</div><div><strong>Value Tools</strong><div class="small">Trackers, interview guides & negotiation cheat sheets.</div></div></div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap">
+        <div>
+          <h3 style="margin:0 0 6px">Let’s Build Your Next Career Chapter</h3>
+          <p style="margin:0;color:rgba(255,255,255,0.9)">Your next opportunity starts with a powerful CV.</p>
+        </div>
+        <div class="actions">
+          <a class="cta-btn" href="#contact" style="background:#fff;color:var(--brand);">Chat with a Recruiter</a>
+          <a class="cta-btn" href="#register" style="background:rgba(255,255,255,0.12);">Submit Your CV for Review</a>
+          <a class="cta-btn" href="#interview" style="background:rgba(255,255,255,0.12);">Call Now for Fast Interview Prep</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="register">
+      <h2>Register Your CV</h2>
+      <div class="expand-card">
+        <div class="expand-head" id="expandHead">
+          <div>
+            <strong>Ready to be matched to open opportunities?</strong>
+            <div class="small">Submit your details and we'll add you to Gap Recruitment's live database.</div>
+          </div>
+          <div class="small">Click to register ▾</div>
+        </div>
+        <form class="form" id="regForm">
+          <input type="text" name="name" placeholder="Full name" required />
+          <input type="tel" name="phone" placeholder="Phone number" required />
+          <input type="email" name="email" placeholder="Email address" required />
+          <input type="text" name="title" placeholder="Current job title" />
+          <input type="file" name="cv" accept="application/pdf,application/msword" />
+          <div class="small">Your details are securely stored and linked directly to our recruitment database.</div>
+          <button type="submit" style="margin-top:8px;background:var(--brand);color:#fff;border:none;">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Explore Job Opportunities</h2>
+      <p class="small">Browse live roles on Gap Recruitment's job board.</p>
+      <div style="margin-top:12px" class="expand-card">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <strong>Current Jobs</strong>
+            <div class="small">Two sample listings previewed here for quick glance.</div>
+          </div>
+          <a class="cta-btn" href="https://gaprecruitment.example" target="_blank">View Current Jobs →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Resource Library</h2>
+      <p class="small">Free tools and guides from recruiters who know what works.</p>
+      <div class="resource-grid" style="margin-top:12px">
+        <div class="expand-card">
+          <strong>Salary Negotiation Guide</strong>
+          <div class="small">Downloadable PDF to prepare your pay conversation.</div>
+        </div>
+        <div class="expand-card">
+          <strong>Interview Readiness Checklist</strong>
+          <div class="small">A simple pre-interview plan to stay calm and prepared.</div>
+        </div>
+        <div class="expand-card">
+          <strong>Job Application Tracker</strong>
+          <div class="small">Keep applications organized when applying locally & abroad.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <h2>Client Testimonials</h2>
+      <div class="cards" style="margin-top:12px">
+        <div class="testi">"I had been sending out applications for months without any responses. After getting my CV revamped, it finally looked professional and clear." — Brian Otieno</div>
+        <div class="testi">"My previous CV was just a list of duties, but now it actually shows what I’ve achieved." — Catherine Njeri</div>
+        <div class="testi">"My LinkedIn profile now feels like a personal brand." — David Mwangi</div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Get in Touch</h2>
+      <div style="display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap">
+        <div style="min-width:280px;background:#fff;padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(10,20,40,0.04)">
+          <strong>FREE 10-MINUTE CONSULTATION</strong>
+          <p class="small">Tailored advice on best package & instant portfolio recommendations.</p>
+          <p style="margin:8px 0"><strong>Call / WhatsApp:</strong> 0784 155 512<br><strong>Email:</strong> info@cvitup.com</p>
+          <p class="small">Visit: Suite A104, Madonna House Annex - Off Westlands Road, Nairobi</p>
+        </div>
+        <div style="flex:1;min-width:320px">
+          <div class="expand-card">
+            <strong>Contacts</strong>
+            <div class="small">Call, text, mail, visit or WhatsApp — we're happy to help.</div>
+            <div style="margin-top:10px">Phone: 02 - 07 - 86 - 86 - 06<br>Email: info@cvitup.com</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap">
+      <div>
+        <strong>CViTUp — By Gap Recruitment</strong>
+        <div class="small" style="margin-top:8px">©️ 2025. All rights reserved | Developed by: Sephanly</div>
+      </div>
+      <div style="min-width:220px">
+        <div class="small"><strong>Quick Links</strong></div>
+        <div style="display:flex;gap:12px;margin-top:8px"><a href="#home">Home</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></div>
+      </div>
+      <div>
+        <div class="small"><strong>Follow</strong></div>
+        <div style="margin-top:8px;display:flex;gap:8px"><a href="#">Twitter</a><a href="#">LinkedIn</a><a href="#">Facebook</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Expand/Collapse register form
+    const head=document.getElementById('expandHead');
+    const form=document.getElementById('regForm');
+    head && head.addEventListener('click',()=>{form.style.display=form.style.display==='block'?'none':'block'})
+
+    // Simple form submit handler (placeholder)
+    const reg=document.getElementById('regForm');
+    reg && reg.addEventListener('submit',(e)=>{e.preventDefault();alert('Thank you — your CV has been submitted. We will contact you.');reg.reset();form.style.display='none'})
+  </script>
+</body>
+</html>
